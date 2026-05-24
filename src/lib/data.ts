@@ -165,10 +165,11 @@ The app features manual food entry, instant macro calculations, and beautiful da
 Perfect for users who want full control over their nutrition tracking with a lightweight, no-nonsense approach.`,
         technologies: ['Swift', 'SwiftUI', 'SwiftData', 'MVVM', 'Charts'],
         screenshots: [
-            'puremetric/img_1.PNG',
-            'puremetric/img_2.PNG',
-            'puremetric/img_3.PNG'
+            'puremetric/img_1.png',
+            'puremetric/img_2.png',
+            'puremetric/img_3.png'
         ],
+        appStoreUrl: 'https://apps.apple.com/pk/app/puremetric/id6757596288',
         github: '#',
         demo: '#'
     },
@@ -226,11 +227,18 @@ export const reviews = [
         text: 'Mohiuddin truly impressed with his exceptional professionalism and coding expertise, ensuring a bug-free experience. His deep understanding and puntual delivery made working with him a breeze, and his fluent communication was the icing on the cake. 👏'
     },
     {
-        name: 'David Chen',
-        role: 'CTO',
-        company: 'StartUp Vision',
-        image: 'https://randomuser.me/api/portraits/men/32.jpg',
-        text: 'Working with Ghulam was a pleasure. He delivered the AI Smart Reminder app ahead of schedule and the code quality was top-notch. He truly understands how to build scalable iOS architectures.'
+        name: 'Moutamid Waseem',
+        role: 'Founder',
+        company: 'PureMetric',
+        image: 'https://randomuser.me/api/portraits/men/22.jpg',
+        text: 'I had great experience working with this iOS developer. They delivered a clean, well-designed app that my requirements perfectly. Communication was smooth, deadlines were respected, and they were quick to make adjustments when needed. Professional, reliable, and skilled. Highly recommended!'
+    },
+    {
+        name: 'Paul Greaves',
+        role: 'Founder',
+        company: 'Fixzy',
+        image: 'https://randomuser.me/api/portraits/men/78.jpg',
+        text: 'Mohiuddin is a true professional. He delivered the app on time and with high quality. He is a great communicator and always available to help. I would recommend him.'
     },
     {
         name: 'Sebastian',
@@ -240,10 +248,31 @@ export const reviews = [
         text: 'This was my first experience working with iOS developer, and it turned out to be very positive. He was able to effectively solve the issues and bugs that came up throughout the project. He was always available and willing to fix the things quickly. I would recommend him.'
     },
     {
-        name: 'Paul Greaves',
+        name: 'Justin Lahaie',
+        role: 'Indie Developer',
+        company: 'Individual',
+        image: 'https://randomuser.me/api/portraits/men/32.jpg',
+        text: "Wow just wow I was struggling with something in my code and now it's solved great work"
+    },
+    {
+        name: 'Gabriel John',
+        role: 'Developer',
+        company: 'Individual',
+        image: 'https://randomuser.me/api/portraits/men/55.jpg',
+        text: 'Thank you for a job well done. That had really slowed me down and you sorted it in less than two days! Awesome stuff'
+    },
+    {
+        name: 'Alfonzo Welch',
         role: 'Founder',
-        company: 'Fixzy',
-        image: 'https://randomuser.me/api/portraits/men/78.jpg',
-        text: 'Mohiuddin is a true professional. He delivered the app on time and with high quality. He is a great communicator and always available to help. I would recommend him.'
+        company: 'Baby Alert International Inc',
+        image: 'https://randomuser.me/api/portraits/men/12.jpg',
+        text: 'Very skilled professional Seller. We will hire him again.'
+    },
+    {
+        name: 'Mustafa Toptas',
+        role: 'Entrepreneur',
+        company: 'Individual',
+        image: 'https://randomuser.me/api/portraits/men/62.jpg',
+        text: 'Great seller. Good developer. Did a very good job. Professional.'
     }
 ];
