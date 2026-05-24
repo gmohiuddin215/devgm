@@ -8,7 +8,7 @@
   import ScrambleButton from '$lib/components/ScrambleButton.svelte';
   import { CONTACT_EMAIL, DISPLAY_EMAIL, SITE_URL } from '$lib/constants';
 
-  import { experience, socialLinks } from '$lib/data';
+  import { experience, reviews, socialLinks } from '$lib/data';
 
   const techPills = [
     "Python", "LangChain", "Swift", "SwiftUI",
@@ -29,6 +29,12 @@
     { name: "Upwork", handle: "Ghulam M.", href: socialLinks.upwork },
 	{ name: "Fiverr", handle: "Ghulam M.", href: socialLinks.fiverr },
 	{ name: "Contra", handle: "Ghulam M.", href: socialLinks.contra },
+  ];
+
+  const reviewStats = [
+    { value: `${reviews.length}+`, label: "Client reviews" },
+    { value: "5.0", label: "Average rating" },
+    { value: "100%", label: "Delivery focused" },
   ];
 
   const floatingBadges = [
@@ -254,6 +260,69 @@
               </span>
             </div>
           </div>
+        </ScrollReveal>
+      {/each}
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews" class="py-[110px] bg-mantle/35">
+  <div class="max-w-[1200px] mx-auto px-6 lg:px-14">
+    <ScrollReveal>
+      <div class="grid grid-cols-1 lg:grid-cols-[0.95fr_1.4fr] gap-10 lg:gap-16 items-end mb-12">
+        <div>
+          <span class="font-mono text-[13px] text-green tracking-[0.12em] block mb-4">
+            // Reviews
+          </span>
+          <h2
+            class="font-display font-bold text-text leading-[1.1]"
+            style="font-size: clamp(40px, 4.5vw, 64px);"
+          >
+            What clients <span class="italic text-green font-light">say.</span>
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+          {#each reviewStats as stat}
+            <div class="border border-surface0 bg-base/45 px-4 py-5">
+              <span class="block font-display text-[clamp(24px,3vw,38px)] font-semibold text-text leading-none">
+                {stat.value}
+              </span>
+              <span class="mt-2 block font-mono text-[10px] uppercase tracking-[0.12em] text-overlay1">
+                {stat.label}
+              </span>
+            </div>
+          {/each}
+        </div>
+      </div>
+    </ScrollReveal>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-px bg-surface0">
+      {#each reviews as review, i}
+        <ScrollReveal delay={i * 0.05} className="h-full">
+          <article class="h-full bg-mantle p-6 lg:p-7 transition-colors duration-300 hover:bg-[#1f1f2e]">
+            <div class="flex items-center gap-4 mb-6">
+              <img
+                src={review.image}
+                alt={review.name}
+                class="h-12 w-12 rounded-full object-cover border border-surface1"
+                loading="lazy"
+              />
+              <div class="min-w-0">
+                <h3 class="font-body text-[16px] font-medium text-text truncate">
+                  {review.name}
+                </h3>
+                <p class="font-mono text-[10px] uppercase tracking-[0.12em] text-overlay1 truncate">
+                  {review.role} / {review.company}
+                </p>
+              </div>
+            </div>
+
+            <p class="font-body text-[14px] font-light text-subtext0 leading-[1.75]">
+              "{review.text}"
+            </p>
+          </article>
         </ScrollReveal>
       {/each}
     </div>

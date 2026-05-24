@@ -22,7 +22,10 @@
 	let lightboxIndex = 0;
 
 	// Dynamically import images from assets folder
-	const imageModules = import.meta.glob<{ default: string }>('$lib/assets/**/*.PNG', { eager: true });
+	const imageModules = import.meta.glob<{ default: string }>(
+		'$lib/assets/**/*.{PNG,png,JPG,jpg,JPEG,jpeg,WEBP,webp}',
+		{ eager: true }
+	);
 	
 	function getImageUrl(screenshotPath: string) {
 		// Check if it's a full URL (placeholder or external)
