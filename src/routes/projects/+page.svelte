@@ -6,17 +6,68 @@
 
   const pageTitle = 'Projects | Ghulam Mohiuddin';
   const pageDescription =
-    "A curated list of projects I've built, spanning applied AI, iOS apps, and full-stack solutions.";
+    "Case studies by Ghulam Mohiuddin covering AI apps, LLM integrations, SwiftUI iOS products, FastAPI backends, RAG systems, and production mobile engineering.";
   const pageUrl = `${SITE_URL}/projects`;
   const ogImage = `${SITE_URL}/og-image.png`;
+  const projectsSchema = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'CollectionPage',
+        '@id': `${pageUrl}#collection`,
+        url: pageUrl,
+        name: pageTitle,
+        description: pageDescription,
+        isPartOf: {
+          '@type': 'WebSite',
+          '@id': `${SITE_URL}/#website`,
+          name: 'Ghulam Mohiuddin Portfolio',
+          url: SITE_URL
+        },
+        about: ['AI engineering', 'iOS development', 'SwiftUI apps', 'LLM applications']
+      },
+      {
+        '@type': 'ItemList',
+        '@id': `${pageUrl}#projects`,
+        name: 'AI and iOS portfolio projects',
+        itemListElement: projects.map((project, index) => ({
+          '@type': 'ListItem',
+          position: index + 1,
+          url: `${SITE_URL}/projects/${project.slug}`,
+          name: project.title,
+          description: project.description
+        }))
+      },
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          {
+            '@type': 'ListItem',
+            position: 1,
+            name: 'Home',
+            item: SITE_URL
+          },
+          {
+            '@type': 'ListItem',
+            position: 2,
+            name: 'Projects',
+            item: pageUrl
+          }
+        ]
+      }
+    ]
+  };
 </script>
 
 <svelte:head>
   <title>{pageTitle}</title>
   <meta name="title" content={pageTitle} />
   <meta name="description" content={pageDescription} />
+  <meta name="keywords" content="Ghulam Mohiuddin projects, AI app portfolio, iOS app portfolio, SwiftUI case studies, LLM app developer, RAG developer, FastAPI backend projects" />
   <meta name="robots" content="index, follow" />
+  <meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large" />
   <link rel="canonical" href={pageUrl} />
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="LLMs summary for Ghulam Mohiuddin" />
 
   <meta property="og:type" content="website" />
   <meta property="og:url" content={pageUrl} />
@@ -32,6 +83,8 @@
   <meta name="twitter:title" content={pageTitle} />
   <meta name="twitter:description" content={pageDescription} />
   <meta name="twitter:image" content={ogImage} />
+
+  {@html `<script type="application/ld+json">${JSON.stringify(projectsSchema)}</script>`}
 </svelte:head>
 
 <div class="pt-[70px]">

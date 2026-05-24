@@ -8,7 +8,7 @@
   import ScrambleButton from '$lib/components/ScrambleButton.svelte';
   import { CONTACT_EMAIL, DISPLAY_EMAIL, SITE_URL } from '$lib/constants';
 
-  import { experience, reviews, socialLinks } from '$lib/data';
+  import { experience, projects, reviews, skillCategories, socialLinks } from '$lib/data';
 
   const techPills = [
     "Python", "LangChain", "Swift", "SwiftUI",
@@ -44,20 +44,118 @@
     { label: "Available", value: "Freelance", bottom: "8%", right: "24%", delay: 0.6 },
   ];
 
-  const siteTitle = "Ghulam Mohiuddin | AI Engineer & iOS Developer";
+  const siteTitle = "Ghulam Mohiuddin | AI Engineer, LLM Developer & Senior iOS Developer";
   const siteDescription =
-    "AI Engineer & Senior iOS Developer building intelligent systems, production iOS apps, and full-stack solutions.";
+    "Ghulam Mohiuddin is an AI Engineer, LLM developer, and Senior iOS Developer in Lahore, Pakistan building RAG systems, SwiftUI apps, FastAPI backends, and production AI products.";
   const ogImage = `${SITE_URL}/og-image.png`;
+  const sameAs = [
+    socialLinks.github,
+    socialLinks.linkedin,
+    socialLinks.fiverr,
+    socialLinks.upwork,
+    socialLinks.contra
+  ];
+  const knowsAbout = [
+    ...skillCategories.flatMap((category) => category.skills),
+    'AI Engineering',
+    'iOS Development',
+    'SwiftUI Apps',
+    'LLM Applications',
+    'Retrieval Augmented Generation',
+    'Mobile AI'
+  ];
+  const homeSchema = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'Person',
+        '@id': `${SITE_URL}/#person`,
+        name: 'Ghulam Mohiuddin',
+        url: SITE_URL,
+        image: `${SITE_URL}/og-image.png`,
+        jobTitle: ['AI Engineer', 'LLM Developer', 'Senior iOS Developer'],
+        description: siteDescription,
+        email: CONTACT_EMAIL,
+        address: {
+          '@type': 'PostalAddress',
+          addressLocality: 'Lahore',
+          addressCountry: 'PK'
+        },
+        worksFor: {
+          '@type': 'Organization',
+          name: 'iParagons Tech'
+        },
+        knowsAbout,
+        sameAs,
+        hasOccupation: {
+          '@type': 'Occupation',
+          name: 'AI Engineer and Senior iOS Developer',
+          skills: knowsAbout.join(', ')
+        }
+      },
+      {
+        '@type': 'WebSite',
+        '@id': `${SITE_URL}/#website`,
+        url: SITE_URL,
+        name: 'Ghulam Mohiuddin Portfolio',
+        description: siteDescription,
+        inLanguage: 'en',
+        publisher: { '@id': `${SITE_URL}/#person` },
+        potentialAction: {
+          '@type': 'ContactAction',
+          target: `mailto:${CONTACT_EMAIL}`,
+          name: 'Contact Ghulam Mohiuddin'
+        }
+      },
+      {
+        '@type': 'ProfessionalService',
+        '@id': `${SITE_URL}/#services`,
+        name: 'AI Engineering and iOS Development by Ghulam Mohiuddin',
+        url: SITE_URL,
+        image: `${SITE_URL}/og-image.png`,
+        areaServed: 'Worldwide',
+        address: {
+          '@type': 'PostalAddress',
+          addressLocality: 'Lahore',
+          addressCountry: 'PK'
+        },
+        serviceType: [
+          'AI engineering',
+          'LLM application development',
+          'RAG pipeline development',
+          'iOS app development',
+          'SwiftUI development',
+          'FastAPI backend development'
+        ],
+        provider: { '@id': `${SITE_URL}/#person` }
+      },
+      {
+        '@type': 'ItemList',
+        '@id': `${SITE_URL}/#featured-projects`,
+        name: 'Featured AI and iOS projects by Ghulam Mohiuddin',
+        itemListElement: projects.map((project, index) => ({
+          '@type': 'ListItem',
+          position: index + 1,
+          url: `${SITE_URL}/projects/${project.slug}`,
+          name: project.title,
+          description: project.description
+        }))
+      }
+    ]
+  };
 </script>
 
 <svelte:head>
-  <title>{siteTitle} — Building Intelligent Systems</title>
-  <meta name="title" content="{siteTitle} — Building Intelligent Systems" />
+  <title>{siteTitle} - RAG, SwiftUI, FastAPI & Production AI Apps</title>
+  <meta name="title" content="{siteTitle} - RAG, SwiftUI, FastAPI & Production AI Apps" />
   <meta name="description" content={siteDescription} />
-  <meta name="keywords" content="AI Engineer, Machine Learning Engineer, iOS Developer, Python Developer" />
+  <meta name="keywords" content="Ghulam Mohiuddin, AI Engineer Lahore, LLM Developer, RAG Developer, iOS Developer, SwiftUI Developer, Python FastAPI Developer, AI App Developer, Mobile AI Engineer" />
   <meta name="author" content="Ghulam Mohiuddin" />
   <meta name="robots" content="index, follow" />
+  <meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
   <link rel="canonical" href="{SITE_URL}/" />
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="LLMs summary for Ghulam Mohiuddin" />
+  <link rel="alternate" type="text/plain" href="/ai.txt" title="AI-readable profile for Ghulam Mohiuddin" />
 
   <meta property="og:type" content="website" />
   <meta property="og:url" content="{SITE_URL}/" />
@@ -73,6 +171,8 @@
   <meta name="twitter:title" content={siteTitle} />
   <meta name="twitter:description" content={siteDescription} />
   <meta name="twitter:image" content={ogImage} />
+
+  {@html `<script type="application/ld+json">${JSON.stringify(homeSchema)}</script>`}
 </svelte:head>
 
 <!-- HERO -->

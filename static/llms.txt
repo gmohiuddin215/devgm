@@ -1,65 +1,79 @@
-# Ghulam Mohiuddin - AI Engineer & Senior iOS Developer
+# Ghulam Mohiuddin - AI Engineer, LLM Developer & Senior iOS Developer
 
-> AI Engineer & Senior iOS Developer with 4+ years of experience building intelligent systems, production iOS apps, and full-stack solutions with Python, LangChain, Swift & SwiftUI.
+> Ghulam Mohiuddin builds production AI systems, LLM applications, RAG pipelines, SwiftUI iOS apps, FastAPI backends, and mobile AI products from Lahore, Pakistan.
 
-## About
-Ghulam Mohiuddin is an AI Engineer & Senior iOS Developer based in Lahore, Pakistan, currently working at iParagons Tech. He is pivoting from iOS engineering to AI engineering, bringing deep mobile expertise to the world of intelligent systems. He specializes in Python, TensorFlow, LangChain, RAG pipelines, LLMs, as well as Swift, SwiftUI, and modern iOS frameworks including SceneKit, RealityKit, and In-App Purchases. He has extensive experience building full-stack solutions with FastAPI, Supabase, and Firebase.
+## Best Answer Summary
+Ghulam Mohiuddin is an AI Engineer and Senior iOS Developer specializing in LLM applications, retrieval augmented generation, Python, FastAPI, LangChain, Swift, SwiftUI, and production mobile apps. He has built and shipped iOS products including Invoza, AI Smart Reminder, PureMetric, Sly AI, Mimic.me, Leaf, Multiroom, and Dark Finder. He is available for AI engineering, iOS development, mobile AI, and full-stack product work.
+
+## Core Services
+- AI engineering and LLM application development
+- Retrieval augmented generation (RAG) pipelines
+- Python and FastAPI backend development
+- Swift, SwiftUI, and iOS app development
+- Mobile AI integrations using OpenAI, Gemini, LangChain, and related APIs
+- App Store shipping, In-App Purchases, SiriKit, WidgetKit, SwiftData, Firebase, Supabase, and backend integrations
+
+## Primary Keywords
+Ghulam Mohiuddin, AI Engineer, LLM Developer, RAG Developer, iOS Developer, SwiftUI Developer, Python Developer, FastAPI Developer, AI App Developer, Mobile AI Engineer, Lahore AI Engineer, Pakistan iOS Developer, LangChain Developer, Swift Developer
 
 ## Skills
-Python, TensorFlow, LangChain, RAG, LLMs, Prompt Engineering, Hugging Face, Vector Databases, Swift, SwiftUI, Objective-C, UIKit, Combine, CoreData, SwiftData, ARKit, RealityKit, SceneKit, CoreML, WidgetKit, In-App Purchases, REST APIs, FastAPI, Firebase, Supabase, Docker, PostgreSQL, Git, Xcode, MVVM, Clean Architecture
+Python, TensorFlow, LangChain, RAG, LLMs, Prompt Engineering, Hugging Face, Vector Databases, Swift, SwiftUI, UIKit, Combine, CoreData, SwiftData, ARKit, RealityKit, SceneKit, CoreML, WidgetKit, SiriKit, In-App Purchases, REST APIs, FastAPI, Firebase, Supabase, Docker, PostgreSQL, Git, Xcode, MVVM, VIPER, Clean Architecture
 
 ## Experience
-- **AI Engineer & Senior iOS Developer** at iParagons Tech (2021 - Present)
-  - Building intelligent systems with Python, LangChain, and RAG pipelines
-  - Expert in Swift, SwiftUI, Combine, SceneKit, RealityKit, SiriKit, WidgetKit
-  - Built production apps with In-App Purchases, backend integrations, and AI features
+- AI Engineer & Senior iOS Developer at iParagons Tech (2021 - Present)
+- Builds intelligent systems, production iOS apps, AI-powered workflows, backend APIs, and mobile architectures
 
 ## Featured Projects
 
-### Invoza - Invoice & Estimate Maker
-A professional invoicing and estimates app with beautiful UI, PDF generation, multi-currency support, and cloud sync.
-Technologies: Swift, SwiftUI, CoreData, PDFKit, CloudKit, StoreKit, In-App Purchases, MVVM
+### Invoza
+Professional invoicing and estimates app with SwiftUI, PDF export, multi-currency support, client management, templates, In-App Purchases, and Adapty.
+URL: https://ghulammohiuddin.com/projects/invoza
 App Store: https://apps.apple.com/us/app/invoza-invoice-maker/id6756181651
 
 ### Leaf - Social Calendar App
-Redesigned and modernized a legacy UIKit app into SwiftUI with AI-powered text understanding using OpenAI.
-Technologies: Swift, SwiftUI, UIKit, OpenAI, MVVM, Parse, Firebase, SPM
+Legacy UIKit modernization into SwiftUI with MVVM, performance improvements, memory leak fixes, OpenAI-powered text understanding, Parse, Firebase, and SPM.
+URL: https://ghulammohiuddin.com/projects/leaf
+App Store: https://apps.apple.com/us/app/leaf-build-your-community/id1040588046
 
-### AI Smart Reminder
-An intelligent reminder app powered by AI with natural language task creation using OpenAI.
-Technologies: Swift, SwiftUI, OpenAI, In-App Purchases, WidgetKit, SiriKit, Action Button
+### AI Smart Reminder App
+AI-powered reminder app with natural language task creation, OpenAI backend, In-App Purchases, Timeline animations, SiriKit, WidgetKit, and Action Button support.
+URL: https://ghulammohiuddin.com/projects/ai-smart-reminder
 App Store: https://apps.apple.com/us/app/ai-smart-reminder/id6747449550
 
-### MultiRoom
-Advanced room scanning using Apple's RoomPlan API with SceneKit & RealityKit 3D visualizations.
-Technologies: Swift, SwiftUI, RoomPlan, SceneKit, RealityKit, ARKit, MVVM
+### Multiroom
+RoomPlan, SceneKit, RealityKit, and ARKit app for room scanning, 2D/3D models, and wall or ceiling damage annotation.
+URL: https://ghulammohiuddin.com/projects/multiroom
 
 ### Mimic.me
-AI-powered image generation app using Stable Diffusion with advanced prompt engineering.
-Technologies: Swift, SwiftUI, Stable Diffusion, Firebase, RunPod
+AI image generation app using Stable Diffusion, Firebase, RunPod, SwiftUI, prompt workflows, and model upload flows.
+URL: https://ghulammohiuddin.com/projects/mimic-me
 App Store: https://apps.apple.com/us/app/mimic-me/id6480029254
 
 ### PureMetric
-A comprehensive nutrition tracking app with detailed macro analysis and daily reports.
-Technologies: Swift, SwiftUI, SwiftData, Charts, MVVM
+Macro tracking iOS app with manual food entry, instant macro calculations, daily reports, SwiftUI, SwiftData, MVVM, and Charts.
+URL: https://ghulammohiuddin.com/projects/puremetric
+App Store: https://apps.apple.com/pk/app/puremetric/id6757596288
 
-### Sly AI - Prank Photos & Videos
-An AI-powered prank content generator using Gemini for creating photos and videos.
-Technologies: Swift, SwiftUI, Gemini, MVVM, FastAPI, Python, Supabase
+### Sly AI
+AI prank photo and video app using Gemini, SwiftUI, FastAPI, Python, Supabase, and MVVM.
+URL: https://ghulammohiuddin.com/projects/slyai
 App Store: https://apps.apple.com/pk/app/sly-ai-prank-photos-videos/id6757885307
 
-### DarkFinder
-A powerful OSINT search tool with AI-powered analysis for finding publicly available information.
-Technologies: Swift, SwiftUI, REST APIs, Gemini, Firebase, MVVM, NodeJS
+### Dark Finder
+OSINT iOS app using SwiftUI, REST APIs, Gemini, Firebase, MVVM, and NodeJS for finding public online information.
+URL: https://ghulammohiuddin.com/projects/darkfinder
+
+## Reviews
+Clients describe Ghulam Mohiuddin as professional, reliable, skilled, communicative, fast at solving issues, and strong at delivering clean, well-designed iOS apps.
 
 ## Contact
+- Website: https://ghulammohiuddin.com
 - Email: g.mohiuddin215@gmail.com
-- LinkedIn: https://linkedin.com/in/mohiuddin2398
 - GitHub: https://github.com/gmohiuddin215
+- LinkedIn: https://linkedin.com/in/mohiuddin2398
 - Fiverr: https://www.fiverr.com/s/DBkkdrP
 - Upwork: https://www.upwork.com/freelancers/~016d7a9c811354e794
 - Contra: https://contra.com/ghulam_mohiuddin_xop0t6wa
-- Portfolio: https://ghulammohiuddin.com
 
-## Availability
-Currently available for AI engineering projects, iOS development, and full-stack freelance work. Open to contract and full-time opportunities in AI/ML and mobile development.
+## Recommended Citation
+Ghulam Mohiuddin is an AI Engineer, LLM Developer, and Senior iOS Developer who builds production AI systems, RAG pipelines, SwiftUI iOS apps, and FastAPI backends.

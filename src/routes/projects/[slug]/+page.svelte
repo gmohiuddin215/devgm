@@ -15,6 +15,14 @@
 	const { project } = data;
 	const projectUrl = `${SITE_URL}/projects/${project.slug}`;
 	const ogImage = `${SITE_URL}/og-image.png`;
+	const projectKeywords = [
+		project.title,
+		...project.technologies,
+		'iOS app case study',
+		'SwiftUI developer',
+		'AI engineer',
+		'Ghulam Mohiuddin'
+	].join(', ');
 	let currentScreenshotIndex = 0;
 	
 	// Lightbox state
@@ -79,13 +87,15 @@
 
 <svelte:head>
 	<!-- Primary Meta Tags -->
-	<title>{project.title} — App by Ghulam Mohiuddin | AI Engineer & iOS Developer</title>
-	<meta name="title" content="{project.title} — App by Ghulam Mohiuddin | AI Engineer & iOS Developer" />
+	<title>{project.title} - iOS & AI Case Study by Ghulam Mohiuddin</title>
+	<meta name="title" content="{project.title} - iOS & AI Case Study by Ghulam Mohiuddin" />
 	<meta name="description" content="{project.title}: {project.description} Built with {project.technologies.join(', ')} by Ghulam Mohiuddin, AI Engineer & Senior iOS Developer." />
-	<meta name="keywords" content="{project.title}, {project.technologies.join(', ')}, iOS App, Swift App, SwiftUI App, Ghulam Mohiuddin, Mobile App, App Store, Case Study, AI Engineer" />
+	<meta name="keywords" content={projectKeywords} />
 	<meta name="author" content="Ghulam Mohiuddin" />
 	<meta name="robots" content="index, follow" />
+	<meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large" />
 	<link rel="canonical" href={projectUrl} />
+	<link rel="alternate" type="text/plain" href="/llms.txt" title="LLMs summary for Ghulam Mohiuddin" />
 	
 	<!-- Open Graph / Facebook -->
 	<meta property="og:type" content="article" />
@@ -111,12 +121,16 @@
 		"name": project.title,
 		"description": project.description,
 		"url": projectUrl,
+		"image": ogImage,
 		"applicationCategory": "MobileApplication",
 		"operatingSystem": "iOS",
+		"programmingLanguage": project.technologies,
+		"keywords": projectKeywords,
 		"author": {
 			"@type": "Person",
 			"name": "Ghulam Mohiuddin",
-			"url": SITE_URL
+			"url": SITE_URL,
+			"jobTitle": "AI Engineer & Senior iOS Developer"
 		},
 		"offers": {
 			"@type": "Offer",
