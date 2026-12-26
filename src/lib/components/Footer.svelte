@@ -1,42 +1,69 @@
 <script lang="ts">
-  const footerLinks = [
-    { href: "/", label: "Home" },
-    { href: "/projects", label: "Projects" },
-    { href: "/#contact", label: "Contact" },
-  ];
+	import { CONTACT_EMAIL, DISPLAY_EMAIL } from '$lib/constants';
+	import { socialLinks } from '$lib/data';
+
+	const socials = [
+		{ label: 'GitHub', href: socialLinks.github },
+		{ label: 'LinkedIn', href: socialLinks.linkedin },
+		{ label: 'Upwork', href: socialLinks.upwork },
+		{ label: 'Contra', href: socialLinks.contra },
+		{ label: 'Fiverr', href: socialLinks.fiverr }
+	];
 </script>
 
-<footer class="bg-crust" style="border-top: 1px solid rgba(205, 214, 244, 0.06);">
-  <div class="max-w-[1200px] mx-auto px-6 lg:px-14 py-8">
-    <div class="flex flex-col md:flex-row items-center justify-between gap-4">
-      <span class="font-display text-[20px] font-bold tracking-tight text-text">
-        GM<span class="text-green">.</span>
-      </span>
+<footer id="inquire" class="hairline-t bg-carbon">
+	<div class="mx-auto max-w-[1360px] px-6 py-20 md:px-12 md:py-24">
+		<p class="mb-6 font-mono text-[11px] tracking-[0.2em] uppercase text-stone">
+			05 / Private Inquiry
+		</p>
 
-      <p class="font-display text-[16px] italic font-light text-subtext0 text-center">
-        Designed & built by Ghulam Mohiuddin <span class="text-green mx-2">✦</span>
-      </p>
+		<div class="grid grid-cols-1 items-end gap-10 lg:grid-cols-12">
+			<div class="lg:col-span-8">
+				<h2
+					class="font-display font-normal leading-[1.08] tracking-[-0.03em] text-bone"
+					style="font-size: clamp(32px, 4.4vw, 56px);"
+				>
+					Inquire for collaborations —<br />
+					<a
+						href={`mailto:${CONTACT_EMAIL}`}
+						class="mt-2 inline-block border-b border-bronze/40 pb-1 font-serif italic text-bronze transition-colors duration-300 hover:border-bronze hover:text-bone"
+					>
+						{DISPLAY_EMAIL} ↗
+					</a>
+				</h2>
+			</div>
 
-      <span class="font-mono text-[11px] tracking-widest text-overlay0">
-        Lahore, Pakistan, {new Date().getFullYear()}
-      </span>
-    </div>
+			<div class="lg:col-span-4 lg:text-right">
+				<p class="font-body text-sm leading-relaxed text-stone">
+					Available for flagship iOS + AI product builds, LLM/RAG architecture, and senior mobile advisory worldwide.
+				</p>
+				<p class="mt-3 font-mono text-[11px] tracking-[0.14em] uppercase text-muted-stone">
+					Direct response within 24 hours
+				</p>
+			</div>
+		</div>
 
-    <div
-      class="mt-4 pt-4 flex items-center justify-center gap-4"
-      style="border-top: 1px solid var(--surface0);"
-    >
-      {#each footerLinks as link, i}
-        <span class="flex items-center gap-4">
-          {#if i > 0}<span class="text-overlay0 text-[11px]">·</span>{/if}
-          <a
-            href={link.href}
-            class="font-mono text-[11px] text-overlay0 hover:text-green transition-colors duration-250"
-          >
-            {link.label}
-          </a>
-        </span>
-      {/each}
-    </div>
-  </div>
+		<div
+			class="hairline-t mt-16 flex flex-col justify-between gap-6 pt-8 font-mono text-[11px] tracking-[0.12em] uppercase text-stone sm:flex-row sm:items-center"
+		>
+			<div class="flex flex-wrap items-center gap-x-6 gap-y-2">
+				{#each socials as item}
+					<a
+						href={item.href}
+						target="_blank"
+						rel="noopener noreferrer"
+						class="transition-colors hover:text-bone"
+					>
+						{item.label}
+					</a>
+				{/each}
+			</div>
+
+			<div class="flex flex-wrap items-center gap-x-4 gap-y-1 text-muted-stone">
+				<span>Lahore, Pakistan — Serving Global Clients</span>
+				<span>·</span>
+				<span>© {new Date().getFullYear()} Ghulam Mohiuddin</span>
+			</div>
+		</div>
+	</div>
 </footer>

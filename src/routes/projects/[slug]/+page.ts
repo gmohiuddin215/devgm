@@ -2,13 +2,19 @@ import { error } from '@sveltejs/kit';
 import { projects } from '$lib/data';
 
 export function load({ params }) {
-    const project = projects.find((p) => p.slug === params.slug);
+	const currentIndex = projects.findIndex((p) => p.slug === params.slug);
 
-    if (!project) {
-        throw error(404, 'Project not found');
-    }
+	if (currentIndex === -1) {
+		throw error(404, 'Project not found');
+	}
 
-    return {
-        project
-    };
+	const project = projects[currentIndex];
+	const prevProject = projects[(currentIndex - 1 + projects.length) % projects.length];
+	const nextProject = projects[(currentIndex + 1) % projects.length];
+
+	return {
+		project,
+		prevProject: { slug: prevProject.slug, title: prevProject.title, index: prevProject.index },
+		nextProject: { slug: nextProject.slug, title: nextProject.title, index: nextProject.index }
+	};
 }

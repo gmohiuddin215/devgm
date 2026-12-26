@@ -1,139 +1,178 @@
 @import "tailwindcss";
 
 :root {
-  --base: #1e1e2e;
-  --mantle: #181825;
-  --crust: #11111b;
-  --surface0: #313244;
-  --surface1: #45475a;
-  --surface2: #585b70;
-  --overlay0: #6c7086;
-  --overlay1: #7f849c;
-  --overlay2: #9399b2;
-  --text: #cdd6f4;
-  --subtext0: #a6adc8;
-  --subtext1: #bac2de;
-  --peach: #fab387;
-  --mauve: #cba6f7;
-  --lavender: #b4befe;
-  --blue: #89b4fa;
-  --teal: #94e2d5;
-  --green: #25D366;
-  --yellow: #f9e2af;
-  --red: #f38ba8;
-  --pink: #f5c2e7;
-  
-  --font-bricolage: "Bricolage Grotesque", system-ui, sans-serif;
-  --font-geist: "Geist", system-ui, sans-serif;
-  --font-jetbrains: "JetBrains Mono", monospace;
+	--carbon: #0b0b0a;
+	--folio: #111110;
+	--obsidian: #171715;
+	--plinth: #141413;
+	--bone: #edeae4;
+	--stone: #8a857e;
+	--muted-stone: #5c5852;
+	--bronze: #c4a47c;
+	--bronze-soft: rgba(196, 164, 124, 0.14);
+	--bronze-border: rgba(196, 164, 124, 0.38);
+	--hairline: rgba(237, 234, 228, 0.1);
+	--hairline-strong: rgba(237, 234, 228, 0.2);
+
+	--font-display: "Inter Tight", "Geist", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+	--font-serif: "Instrument Serif", "Iowan Old Style", Georgia, serif;
+	--font-body: "Geist", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+	--font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 }
 
 @theme inline {
-  --color-base: var(--base);
-  --color-mantle: var(--mantle);
-  --color-crust: var(--crust);
-  --color-surface0: var(--surface0);
-  --color-surface1: var(--surface1);
-  --color-surface2: var(--surface2);
-  --color-overlay0: var(--overlay0);
-  --color-overlay1: var(--overlay1);
-  --color-overlay2: var(--overlay2);
-  --color-text: var(--text);
-  --color-subtext0: var(--subtext0);
-  --color-subtext1: var(--subtext1);
-  --color-peach: var(--peach);
-  --color-mauve: var(--mauve);
-  --color-lavender: var(--lavender);
-  --color-blue: var(--blue);
-  --color-teal: var(--teal);
-  --color-green: var(--green);
-  --color-yellow: var(--yellow);
-  --color-red: var(--red);
-  --color-pink: var(--pink);
+	--color-carbon: var(--carbon);
+	--color-folio: var(--folio);
+	--color-obsidian: var(--obsidian);
+	--color-plinth: var(--plinth);
+	--color-bone: var(--bone);
+	--color-stone: var(--stone);
+	--color-muted-stone: var(--muted-stone);
+	--color-bronze: var(--bronze);
 
-  --font-display: var(--font-bricolage);
-  --font-body: var(--font-geist);
-  --font-mono: var(--font-jetbrains);
+	--font-display: var(--font-display);
+	--font-serif: var(--font-serif);
+	--font-body: var(--font-body);
+	--font-mono: var(--font-mono);
 }
 
 html {
-  scroll-behavior: smooth;
+	scroll-behavior: smooth;
+	background-color: var(--carbon);
+	color: var(--bone);
 }
 
 body {
-  background-color: #04040f;
-  color: var(--text);
-  font-family: var(--font-body), system-ui, sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-  cursor: none;
+	background-color: var(--carbon);
+	color: var(--bone);
+	font-family: var(--font-body);
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+	overflow-x: clip;
 }
 
-@media (pointer: fine) {
-  *, *::before, *::after, a, button {
-    cursor: none !important;
-  }
+/* Tactile micro-grain surface texture */
+body::before {
+	content: "";
+	position: fixed;
+	inset: 0;
+	pointer-events: none;
+	z-index: 60;
+	opacity: 0.028;
+	background-image: radial-gradient(rgba(237, 234, 228, 0.85) 0.5px, transparent 0.5px);
+	background-size: 3px 3px;
 }
 
 ::selection {
-  background-color: rgba(250, 179, 135, 0.25);
-  color: var(--text);
+	background-color: rgba(196, 164, 124, 0.28);
+	color: var(--bone);
 }
 
+/* Subtle custom scrollbar */
 ::-webkit-scrollbar {
-  width: 8px;
+	width: 6px;
 }
 ::-webkit-scrollbar-track {
-  background: var(--mantle);
+	background: var(--carbon);
 }
 ::-webkit-scrollbar-thumb {
-  background: var(--surface1);
-  border-radius: 4px;
+	background: #272623;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: var(--green);
+	background: var(--bronze);
 }
 
 @supports (scrollbar-color: auto) {
-  html {
-    scrollbar-color: var(--surface1) var(--mantle);
-    scrollbar-width: thin;
-  }
+	html {
+		scrollbar-color: #272623 var(--carbon);
+		scrollbar-width: thin;
+	}
 }
 
-@keyframes marquee {
-  0% {
-    transform: translateX(0);
-  }
-  100% {
-    transform: translateX(-50%);
-  }
+/* Architectural hairline structural rules */
+.hairline-t {
+	border-top: 1px solid var(--hairline);
+}
+.hairline-b {
+	border-bottom: 1px solid var(--hairline);
+}
+.hairline-l {
+	border-left: 1px solid var(--hairline);
+}
+.hairline-r {
+	border-right: 1px solid var(--hairline);
+}
+.hairline-all {
+	border: 1px solid var(--hairline);
 }
 
-@keyframes blink {
-  0%, 100% { opacity: 1; }
-  50% { opacity: 0; }
+/* Museum plinth directional rim lighting */
+.noir-plinth {
+	background: radial-gradient(
+		circle at 50% 24%,
+		rgba(196, 164, 124, 0.1) 0%,
+		rgba(17, 17, 16, 0.96) 62%,
+		#0b0b0a 100%
+	);
 }
 
-@keyframes pulse-glow {
-  0%, 100% {
-    box-shadow: 0 0 4px rgba(250, 179, 135, 0.6);
-  }
-  50% {
-    box-shadow: 0 0 12px rgba(250, 179, 135, 0.9);
-  }
+/* Editorial underline link choreography */
+.editorial-link {
+	position: relative;
+	display: inline-flex;
+	align-items: center;
+	gap: 0.5rem;
+	padding-bottom: 4px;
+	border-bottom: 1px solid rgba(196, 164, 124, 0.38);
+	transition:
+		border-color 280ms ease,
+		color 280ms ease;
 }
 
-@keyframes float {
-  0%, 100% { transform: translateY(0px); }
-  50% { transform: translateY(-12px); }
+.editorial-link:hover {
+	border-bottom-color: var(--bronze);
+	color: var(--bone);
 }
 
-@utility pill {
-  & {
-    @apply font-mono text-[11px] text-subtext1 border border-surface1 rounded-full px-3 py-1.5 transition-all duration-300 hover:border-green hover:text-green;
-  }
-  &:hover {
-    background-color: rgba(250, 179, 135, 0.06);
-  }
+/* Sleek hardware iPhone exhibition frame */
+.hardware-frame {
+	border-radius: 36px;
+	background: linear-gradient(145deg, #272624 0%, #111110 50%, #1f1e1c 100%);
+	padding: 8px;
+	box-shadow:
+		0 36px 80px -18px rgba(0, 0, 0, 0.9),
+		0 0 0 1px rgba(237, 234, 228, 0.14),
+		inset 0 1px 1px rgba(255, 255, 255, 0.14);
+}
+
+.hardware-screen {
+	border-radius: 29px;
+	overflow: hidden;
+	background: #0b0b0a;
+	border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+/* Subtle reveal keyframes */
+@keyframes editorialFadeUp {
+	from {
+		opacity: 0;
+		transform: translateY(14px);
+	}
+	to {
+		opacity: 1;
+		transform: translateY(0);
+	}
+}
+
+.animate-editorial {
+	animation: editorialFadeUp 560ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	html {
+		scroll-behavior: auto;
+	}
+	.animate-editorial {
+		animation: none;
+	}
 }
