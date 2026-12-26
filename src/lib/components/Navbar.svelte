@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { page } from '$app/stores';
-	import { commandPalette } from '$lib/stores/commandPalette.svelte';
+	import { CONTACT_EMAIL } from '$lib/constants';
 
 	const navLinks = [
 		{ href: '/projects', label: 'Work (08)' },
@@ -39,7 +39,7 @@
 					class="font-mono text-[11px] tracking-[0.16em] uppercase transition-colors duration-200 {isActive(
 						link.href
 					)
-						? 'text-bone border-b border-bronze pb-0.5'
+						? 'border-b border-bronze pb-0.5 text-bone'
 						: 'text-stone hover:text-bone'}"
 				>
 					{link.label}
@@ -47,33 +47,20 @@
 			{/each}
 		</nav>
 
-		<div class="flex items-center gap-3">
-			<button
-				type="button"
-				id="nav-ask-ai-btn"
-				onclick={() => commandPalette.show()}
-				class="hairline-all flex cursor-pointer items-center gap-2 px-3 py-1.5 font-mono text-[11px] tracking-[0.12em] text-stone transition-colors hover:border-bronze/60 hover:text-bone"
-				aria-label="Open Atelier AI Concierge"
-			>
-				<span class="text-bronze">⌘K</span>
-				<span class="hidden sm:inline">Ask AI</span>
-			</button>
-
-			<button
-				type="button"
-				id="nav-mobile-toggle"
-				onclick={() => (mobileOpen = !mobileOpen)}
-				class="hairline-all flex h-8 w-8 cursor-pointer items-center justify-center text-stone transition-colors hover:text-bone md:hidden"
-				aria-label="Toggle navigation menu"
-				aria-expanded={mobileOpen}
-			>
-				{#if mobileOpen}
-					<span class="font-mono text-xs">✕</span>
-				{:else}
-					<span class="font-mono text-xs">≡</span>
-				{/if}
-			</button>
-		</div>
+		<button
+			type="button"
+			id="nav-mobile-toggle"
+			onclick={() => (mobileOpen = !mobileOpen)}
+			class="hairline-all flex h-8 w-8 cursor-pointer items-center justify-center text-stone transition-colors hover:text-bone md:hidden"
+			aria-label="Toggle navigation menu"
+			aria-expanded={mobileOpen}
+		>
+			{#if mobileOpen}
+				<span class="font-mono text-xs">✕</span>
+			{:else}
+				<span class="font-mono text-xs">≡</span>
+			{/if}
+		</button>
 	</div>
 </header>
 
@@ -94,16 +81,13 @@
 			{/each}
 		</div>
 
-		<button
-			type="button"
-			onclick={() => {
-				closeMobile();
-				commandPalette.show();
-			}}
-			class="hairline-all flex w-full cursor-pointer items-center justify-between bg-folio px-4 py-3.5 font-mono text-xs text-stone"
+		<a
+			href={`mailto:${CONTACT_EMAIL}`}
+			onclick={closeMobile}
+			class="hairline-all flex w-full items-center justify-between bg-folio px-4 py-3.5 font-mono text-xs tracking-[0.12em] uppercase text-bone"
 		>
-			<span><span class="text-bronze">⌘K</span> &nbsp;Ask Atelier AI anything...</span>
-			<span>↵</span>
-		</button>
+			<span>Direct Inquiry</span>
+			<span class="text-bronze">↗</span>
+		</a>
 	</div>
 {/if}

@@ -2,7 +2,6 @@
 	import profilePortrait from '$lib/assets/profile.webp';
 	import WorkExhibition from '$lib/components/WorkExhibition.svelte';
 	import AtelierAI from '$lib/components/AtelierAI.svelte';
-	import { commandPalette } from '$lib/stores/commandPalette.svelte';
 	import { CONTACT_EMAIL, SITE_URL } from '$lib/constants';
 	import {
 		experience,
@@ -259,7 +258,7 @@
 		</div>
 	</div>
 
-	<!-- Bottom Architectural Strip & Live ⌘K Concierge Launcher -->
+	<!-- Bottom Architectural Strip -->
 	<div class="hairline-t">
 		<div
 			class="mx-auto grid max-w-[1360px] grid-cols-1 items-center gap-4 px-6 py-5 md:grid-cols-3 md:px-12"
@@ -268,22 +267,11 @@
 				Production LLMs, RAG pipelines &amp; App Store native software.
 			</p>
 
-			<button
-				type="button"
-				id="hero-ask-ai-bar"
-				onclick={() => commandPalette.show()}
-				class="hairline-all group flex cursor-pointer items-center justify-between gap-3 bg-folio/80 px-4 py-2.5 text-left transition-colors hover:border-bronze/60"
+			<p
+				class="font-mono text-[11px] tracking-[0.14em] uppercase text-muted-stone md:text-center"
 			>
-				<span class="flex min-w-0 items-center gap-3">
-					<span class="shrink-0 font-mono text-[11px] text-bronze">⌘K</span>
-					<span class="truncate text-xs text-stone transition-colors group-hover:text-bone">
-						Ask AI about my architecture or scope a project...
-					</span>
-				</span>
-				<span class="font-mono text-xs text-muted-stone transition-colors group-hover:text-bronze">
-					↵
-				</span>
-			</button>
+				Lahore, Pakistan — Serving Global Clients
+			</p>
 
 			<div
 				class="font-mono text-[11px] tracking-[0.14em] uppercase text-stone md:text-right"
