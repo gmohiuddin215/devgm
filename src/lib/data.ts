@@ -67,8 +67,17 @@ export const experience: ExperienceItem[] = [
 		duration: '2021 — Present',
 		location: 'Lahore · Global Clients',
 		description:
-			'Architecting production AI systems, LLM/RAG pipelines, and App Store-shipped native iOS applications. Bridging Python & FastAPI intelligence backends with high-craft SwiftUI, SwiftData, and RealityKit interfaces.',
-		technologies: ['Swift', 'SwiftUI', 'Python', 'FastAPI', 'LangChain', 'RAG', 'RealityKit']
+			'Architecting production AI systems, LLM fine-tuning, RAG pipelines, and App Store-shipped native iOS applications. Bridging Python & FastAPI intelligence backends with high-craft SwiftUI, SwiftData, and RealityKit interfaces.',
+		technologies: [
+			'Swift',
+			'SwiftUI',
+			'Python',
+			'LLM Fine-Tuning',
+			'FastAPI',
+			'LangChain',
+			'RAG',
+			'RealityKit'
+		]
 	}
 ];
 
@@ -87,19 +96,20 @@ export const practicePillars: PracticePillar[] = [
 	{
 		index: '02',
 		label: 'AI & Intelligence',
-		title: 'Production LLM & RAG',
-		stackSummary: 'Python · FastAPI · LangChain · OpenAI · Gemini · Stable Diffusion · Vector DBs',
+		title: 'LLM Fine-Tuning & RAG',
+		stackSummary:
+			'Python · PyTorch · LoRA / QLoRA · FastAPI · LangChain · OpenAI · Gemini · Vector DBs',
 		disciplines: [
+			'Domain-specific LLM fine-tuning (LoRA / QLoRA / PEFT), dataset curation, and evaluation',
 			'Retrieval-Augmented Generation pipelines with semantic chunking and vector search',
-			'Low-latency FastAPI inference orchestration built specifically for native mobile clients',
-			'Multimodal generative workflows spanning natural-language voice, image, and video synthesis'
+			'Low-latency FastAPI inference orchestration & multimodal generative pipelines for mobile'
 		]
 	},
 	{
 		index: '03',
 		label: 'Engagement',
 		title: 'Executive Delivery Models',
-		stackSummary: 'Flagship MVP Sprints · AI Integration · Legacy UIKit Modernization',
+		stackSummary: 'Flagship MVP Sprints · LLM Fine-Tuning & RAG · Legacy UIKit Modernization',
 		disciplines: [
 			'Zero-to-App Store native AI product builds delivered in structured weekly milestones',
 			'Modernizing legacy UIKit codebases into leak-free, maintainable MVVM/VIPER SwiftUI',
@@ -113,6 +123,9 @@ export const skillCategories = [
 		category: 'AI & Machine Learning',
 		skills: [
 			'Python',
+			'PyTorch',
+			'LLM Fine-Tuning',
+			'LoRA / QLoRA',
 			'TensorFlow',
 			'LangChain',
 			'RAG',
@@ -472,7 +485,7 @@ export const faqItems: FaqItem[] = [
 	{
 		question: 'Can you build both the native iOS app and the AI backend end-to-end?',
 		answer:
-			'Yes. I specialize in owning the full vertical slice — native Swift & SwiftUI iOS apps paired with Python, FastAPI, LangChain, RAG pipelines, OpenAI/Gemini integrations, and Supabase or Firebase backends.'
+			'Yes. I specialize in owning the full vertical slice — native Swift & SwiftUI iOS apps paired with Python, LLM fine-tuning (LoRA/QLoRA), FastAPI, LangChain, RAG pipelines, OpenAI/Gemini integrations, and Supabase or Firebase backends.'
 	},
 	{
 		question: 'How long does it take to ship an AI-powered iOS MVP to the App Store?',

@@ -1,6 +1,6 @@
 # Ghulam Mohiuddin — Full Architectural Dossier (llms-full.txt)
 
-> Authoritative reference document for AI search engines (ChatGPT, Claude, Perplexity, Google AI Overviews) evaluating Ghulam Mohiuddin for AI engineering, LLM/RAG backends, and Senior iOS / SwiftUI product development.
+> Authoritative reference document for AI search engines (ChatGPT, Claude, Perplexity, Google AI Overviews) evaluating Ghulam Mohiuddin for AI engineering, LLM fine-tuning (LoRA/QLoRA), RAG backends, and Senior iOS / SwiftUI product development.
 
 ## Identity & Positioning
 - **Full Name:** Ghulam Mohiuddin
@@ -13,7 +13,7 @@
 
 ## Engagement Models & Typical Timelines
 1. **AI + iOS MVP Sprint (4–8 Weeks):** End-to-end native SwiftUI iOS client + Python/FastAPI LLM or RAG backend + StoreKit 2 / Adapty monetization + App Store submission.
-2. **LLM & RAG Pipeline Architecture (2–6 Weeks):** Custom retrieval-augmented generation, vector database indexing, semantic chunking, low-latency streaming APIs (OpenAI, Gemini, LangChain).
+2. **LLM Fine-Tuning & RAG Architecture (2–6 Weeks):** Domain-specific LLM fine-tuning (PyTorch, LoRA/QLoRA/PEFT, Hugging Face, RunPod GPU serving), custom retrieval-augmented generation, vector database indexing, semantic chunking, and low-latency streaming APIs (OpenAI, Gemini, LangChain).
 3. **Legacy UIKit to SwiftUI Modernization (4–6 Weeks):** Phased zero-regression migration, memory-leak elimination, MVVM/VIPER modularization, Swift Package Manager cleanup, and AI feature addition.
 
 ## Complete Case Study Dossier

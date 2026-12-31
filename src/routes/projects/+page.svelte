@@ -19,7 +19,7 @@
 
 	const pageTitle = 'Archive & Case Studies | Ghulam Mohiuddin';
 	const pageDescription =
-		'Production case studies by Ghulam Mohiuddin covering App Store SwiftUI products, OpenAI/Gemini integrations, RAG pipelines, FastAPI backends, and Apple RoomPlan 3D apps.';
+		'Production case studies by Ghulam Mohiuddin covering App Store SwiftUI products, LLM fine-tuning, OpenAI/Gemini integrations, RAG pipelines, FastAPI backends, and Apple RoomPlan 3D apps.';
 	const pageUrl = `${SITE_URL}/projects`;
 	const ogImage = `${SITE_URL}/og-image.png`;
 
@@ -68,7 +68,7 @@
 	<meta name="description" content={pageDescription} />
 	<meta
 		name="keywords"
-		content="Ghulam Mohiuddin projects, AI app portfolio, iOS case studies, SwiftUI developer, FastAPI RAG projects, RoomPlan RealityKit"
+		content="Ghulam Mohiuddin projects, AI app portfolio, LLM fine-tuning, iOS case studies, SwiftUI developer, FastAPI RAG projects, RoomPlan RealityKit"
 	/>
 	<meta name="robots" content="index, follow" />
 	<link rel="canonical" href={pageUrl} />

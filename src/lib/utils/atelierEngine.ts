@@ -36,6 +36,10 @@ export function deterministicBrief(prompt: string): BriefResponse {
 	const wantsSpatial = /room|3d|lidar|ar|arkit|spatial|reality|scene|scan|floor/.test(t);
 	const wantsMigration = /uikit|legacy|migrat|refactor|moderniz|memory|leak|crash|slow/.test(t);
 	const wantsVoice = /voice|siri|audio|speech|remind|widget|action button/.test(t);
+	const wantsFineTuning =
+		/fine.?tun|lora|qlora|peft|custom model|train|weights|dataset|llama|mistral|deepseek|huggingface/.test(
+			t
+		);
 	const wantsRag = /rag|pdf|doc|knowledge|vector|search|enterprise|chat|llm|agent/.test(t);
 	const wantsGenMedia = /image|photo|video|diffusion|generat|avatar|prank|media/.test(t);
 	const wantsFinance =
@@ -65,7 +69,10 @@ export function deterministicBrief(prompt: string): BriefResponse {
 		matchedSlugs.push('puremetric');
 	}
 
-	if (wantsRag) {
+	if (wantsFineTuning) {
+		aiLayers.push('Python', 'PyTorch', 'LoRA / QLoRA', 'Hugging Face', 'RunPod GPU', 'FastAPI');
+		matchedSlugs.push('mimic-me', 'slyai');
+	} else if (wantsRag) {
 		aiLayers.push('Python', 'FastAPI', 'LangChain', 'pgvector RAG', 'OpenAI / Gemini');
 		matchedSlugs.push('ai-smart-reminder', 'slyai');
 	} else if (wantsGenMedia) {
@@ -93,7 +100,11 @@ export function deterministicBrief(prompt: string): BriefResponse {
 	let architectureNote =
 		'LOCAL-FIRST SWIFTDATA PERSISTENCE · LOW-LATENCY FASTAPI ORCHESTRATION · APP STORE COMPLIANCE BUILT IN.';
 
-	if (wantsSpatial) {
+	if (wantsFineTuning) {
+		horizon = '4–6 Weeks · Dataset Prep, Fine-Tuning & Inference API';
+		architectureNote =
+			'CURATED DOMAIN DATASET · LORA/QLORA ADAPTER TRAINING · EVALUATION BENCHMARKS & LOW-LATENCY GPU SERVING.';
+	} else if (wantsSpatial) {
 		horizon = '6–9 Weeks · Spatial Prototype to Field Release';
 		architectureNote =
 			'REAL-TIME LIDAR MESH CAPTURE · SYNCHRONIZED 2D FLOORPLAN & 3D REALITYKIT ANNOTATION COORDINATES.';
@@ -154,11 +165,11 @@ export function deterministicConcierge(prompt: string): ConciergeResponse {
 		};
 	}
 
-	if (/rag|backend|python|fastapi|langchain|vector|llm|gemini|ai/.test(t)) {
+	if (/fine.?tun|lora|qlora|rag|backend|python|fastapi|langchain|vector|llm|gemini|ai/.test(t)) {
 		return {
-			headline: 'Production AI, RAG & Backend Stack',
+			headline: 'LLM Fine-Tuning, RAG & Backend Stack',
 			answer:
-				'Ghulam architects end-to-end AI backends with Python, FastAPI, LangChain, RAG vector pipelines, OpenAI, Gemini, Stable Diffusion (RunPod), Supabase, Firebase, and Docker — directly connected to native iOS clients such as Sly AI, Mimic.me, and AI Smart Reminder.',
+				'Ghulam architects end-to-end AI backends with Python, PyTorch, LLM fine-tuning (LoRA / QLoRA / PEFT), FastAPI, LangChain, RAG vector pipelines, OpenAI, Gemini, Stable Diffusion (RunPod), Supabase, Firebase, and Docker — directly connected to native iOS clients such as Sly AI, Mimic.me, and AI Smart Reminder.',
 			citations: [
 				{ title: 'Sly AI', slug: 'slyai', detail: 'Gemini · FastAPI · Python · Supabase' },
 				{ title: 'Mimic.me', slug: 'mimic-me', detail: 'Stable Diffusion · RunPod · Firebase' }

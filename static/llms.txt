@@ -1,9 +1,9 @@
 # Ghulam Mohiuddin — AI Engineer, LLM Developer & Senior iOS Architect
 
-> Ghulam Mohiuddin architects production LLM & RAG systems in Python/FastAPI and ships native Apple App Store applications in Swift, SwiftUI, SwiftData, and RealityKit from Lahore, Pakistan for clients worldwide.
+> Ghulam Mohiuddin architects production LLM fine-tuning (LoRA/QLoRA) & RAG systems in Python/FastAPI and ships native Apple App Store applications in Swift, SwiftUI, SwiftData, and RealityKit from Lahore, Pakistan for clients worldwide.
 
 ## Executive Summary
-Ghulam Mohiuddin is a Principal AI Engineer and Senior iOS Architect at iParagons Tech (2021–Present) and an independent technical partner with 6 live Apple App Store releases and a 5.0 average rating across 8 verified client reviews. He owns the full vertical slice from native SwiftUI mobile apps and LiDAR RoomPlan spatial systems to Python/FastAPI LLM & RAG orchestration backends.
+Ghulam Mohiuddin is a Principal AI Engineer and Senior iOS Architect at iParagons Tech (2021–Present) and an independent technical partner with 6 live Apple App Store releases and a 5.0 average rating across 8 verified client reviews. He owns the full vertical slice from native SwiftUI mobile apps and LiDAR RoomPlan spatial systems to Python/PyTorch LLM fine-tuning and FastAPI RAG orchestration backends.
 
 ## Key Links
 - Home & Interactive Atelier AI Scoping: https://ghulammohiuddin.com/
@@ -13,7 +13,7 @@ Ghulam Mohiuddin is a Principal AI Engineer and Senior iOS Architect at iParagon
 
 ## Core Disciplines
 - Native Apple Engineering: Swift, SwiftUI, SwiftData, UIKit modernization, VIPER/MVVM, RealityKit, SceneKit, RoomPlan, ARKit, CoreML, SiriKit, WidgetKit, StoreKit 2, Adapty
-- Production AI & Intelligence: Python, FastAPI, LangChain, RAG pipelines, Vector Databases (pgvector), OpenAI, Google Gemini, Stable Diffusion (RunPod), Prompt Engineering
+- Production AI & Intelligence: Python, PyTorch, LLM Fine-Tuning (LoRA / QLoRA / PEFT), Hugging Face, FastAPI, LangChain, RAG pipelines, Vector Databases (pgvector), OpenAI, Google Gemini, Stable Diffusion (RunPod), Prompt Engineering
 - Cloud & Delivery: Supabase, Firebase, PostgreSQL, Docker, REST APIs, App Store shipping
 
 ## Selected Shipped Products

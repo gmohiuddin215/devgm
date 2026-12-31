@@ -35,7 +35,7 @@
 
 			<div class="lg:col-span-4 lg:text-right">
 				<p class="font-body text-sm leading-relaxed text-stone">
-					Available for flagship iOS + AI product builds, LLM/RAG architecture, and senior mobile advisory worldwide.
+					Available for flagship iOS + AI product builds, LLM fine-tuning &amp; RAG architecture, and senior mobile advisory worldwide.
 				</p>
 				<p class="mt-3 font-mono text-[11px] tracking-[0.14em] uppercase text-muted-stone">
 					Direct response within 24 hours

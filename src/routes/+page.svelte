@@ -30,7 +30,7 @@
 
 	const siteTitle = 'Ghulam Mohiuddin | AI Engineer, LLM Developer & Senior iOS Architect';
 	const siteDescription =
-		'Ghulam Mohiuddin is an AI Engineer, LLM developer, and Senior iOS Architect building production RAG pipelines, FastAPI backends, and App Store-shipped SwiftUI & RealityKit apps.';
+		'Ghulam Mohiuddin is an AI Engineer, LLM developer, and Senior iOS Architect specializing in LLM fine-tuning (LoRA/QLoRA), production RAG pipelines, FastAPI backends, and App Store-shipped SwiftUI & RealityKit apps.';
 	const ogImage = `${SITE_URL}/og-image.png`;
 
 	const sameAs = [
@@ -47,6 +47,8 @@
 		'iOS Architecture',
 		'SwiftUI Apps',
 		'LLM Applications',
+		'LLM Fine-Tuning',
+		'LoRA and QLoRA Fine-Tuning',
 		'Retrieval Augmented Generation',
 		'RoomPlan & RealityKit'
 	];
@@ -93,6 +95,7 @@
 				areaServed: 'Worldwide',
 				serviceType: [
 					'AI engineering',
+					'LLM fine-tuning',
 					'LLM application development',
 					'RAG pipeline development',
 					'iOS app architecture',
@@ -148,7 +151,7 @@
 	<meta name="description" content={siteDescription} />
 	<meta
 		name="keywords"
-		content="Ghulam Mohiuddin, AI Engineer, Senior iOS Architect, LLM Developer, RAG Developer, SwiftUI Developer, Python FastAPI Developer, RoomPlan ARKit Developer, Mobile AI Engineer"
+		content="Ghulam Mohiuddin, AI Engineer, Senior iOS Architect, LLM Fine-Tuning Engineer, LoRA QLoRA, LLM Developer, RAG Developer, SwiftUI Developer, Python FastAPI Developer, RoomPlan ARKit Developer, Mobile AI Engineer"
 	/>
 	<meta name="author" content="Ghulam Mohiuddin" />
 	<meta name="robots" content="index, follow" />
@@ -206,9 +209,9 @@
 				</h1>
 
 				<p class="mt-9 max-w-[490px] font-body text-[15px] leading-[1.82] text-stone">
-					Designing production LLM &amp; RAG backends in Python and shipping App Store native
-					software in SwiftUI, SwiftData, and RealityKit — crafted with architectural restraint for
-					founders who demand enduring quality.
+					Designing production LLM fine-tuning &amp; RAG backends in Python and shipping App Store
+					native software in SwiftUI, SwiftData, and RealityKit — crafted with architectural
+					restraint for founders who demand enduring quality.
 				</p>
 
 				<div class="mt-10 flex flex-wrap items-center gap-8 text-sm">
@@ -264,7 +267,7 @@
 			class="mx-auto grid max-w-[1360px] grid-cols-1 items-center gap-4 px-6 py-5 md:grid-cols-3 md:px-12"
 		>
 			<p class="font-body text-xs leading-relaxed text-stone">
-				Production LLMs, RAG pipelines &amp; App Store native software.
+				Production LLM fine-tuning, RAG pipelines &amp; App Store native software.
 			</p>
 
 			<p

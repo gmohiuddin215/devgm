@@ -57,6 +57,24 @@
 			}
 		},
 		{
+			id: 'finetune',
+			label: 'LLM Fine-Tuning',
+			prompt:
+				'We want to fine-tune an open-weights LLM with LoRA/QLoRA on our domain dataset and serve it over a low-latency FastAPI backend for iOS.',
+			memo: {
+				memoNumber: 'NO. 046',
+				iosClient: 'SwiftUI, Streaming SSE Client, Keychain Auth, Offline Cache',
+				intelligence: 'Python, PyTorch, LoRA / QLoRA, Hugging Face, RunPod GPU, FastAPI',
+				horizon: '4–6 Weeks · Dataset Prep, Fine-Tuning & Production Inference',
+				precedent: [
+					{ title: 'Mimic.me', slug: 'mimic-me', status: 'Live on App Store' },
+					{ title: 'Sly AI', slug: 'slyai', status: 'Live on App Store' }
+				],
+				architectureNote:
+					'CURATED DOMAIN DATASET · QUANTIZED LORA/QLORA ADAPTERS · BENCHMARKED EVAL HARNESS & DEDICATED GPU SERVING.'
+			}
+		},
+		{
 			id: 'spatial',
 			label: 'RoomPlan 3D Spatial',
 			prompt:
